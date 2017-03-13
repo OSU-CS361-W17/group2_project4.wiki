@@ -6,11 +6,11 @@
 * Conversation: Placing a ship efficiently is making the computer randomly place ships on the game board with without placing ships on top of each other, or outside of the board, as well as making the computer have a different gameboard each game.
 * Confirmation: When a game is created three different times, the ship placement for computers shall be different each time.
 
-### Joseph Struth:
+### Joseph Struth: Hard mode for computer fire
 
-* User Story:
-* Conversation:
-* Confirmation:
+* User Story: As a player I want to be able to increase the difficulty of the game in hard mode and have the Computer play with increased difficulty so that the game is more challenging.
+* Conversation: Computer will play with increased ability by attempting to shoot at a ship until it is sunk.
+* Confirmation: When the computer hits a ship it will begin firing at an adjacent square, if it hits again it will continue firing that direction until a ship is sunk.
 
 ### Meagan Olsen:
 
