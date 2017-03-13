@@ -20,7 +20,7 @@
 
 ### Mark Bereza:
 * Feature Pseudo-code Implementation 
-[Feature Pseudo-code Implementation](https://github.com/OSU-CS361-W17/group2_project4/blob/ui-designs/New%20Doc%202017-03-12%20(1).pdf)
+[Feature Pseudo-code Implementation by Mark Bereza](https://github.com/OSU-CS361-W17/group2_project4/blob/ui-designs/New%20Doc%202017-03-12%20(1).pdf)
 * User Story:
 * Conversation:
 * Confirmation:
