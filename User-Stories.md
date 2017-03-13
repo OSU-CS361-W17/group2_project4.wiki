@@ -19,6 +19,8 @@
 * Confirmation:
 
 ### Mark Bereza:
+*Feature Pseudo-code Implementation 
+
 
 * User Story:
 * Conversation:
