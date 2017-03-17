@@ -14,9 +14,9 @@
 
 ### Meagan Olsen:
 
-* User Story:
-* Conversation:
-* Confirmation:
+* User Story:As a player, I want my opponent, the computer, to fire in a pattern, so that it can simulate a more realistic opponent.
+* Conversation: Computer will fire in a pattern that could cause it to win the game.
+* Confirmation: The computer's shots will show some sort of visible pattern that could result in winning the game. 
 
 ### Mark Bereza:
 * Feature Pseudo-code Implementation 
