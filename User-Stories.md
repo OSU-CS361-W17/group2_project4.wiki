@@ -12,7 +12,7 @@
 * Conversation: Computer will play with increased ability by attempting to shoot at a ship until it is sunk.
 * Confirmation: When the computer hits a ship it will begin firing at an adjacent square, if it hits again it will continue firing that direction until a ship is sunk.
 
-### Meagan Olsen:
+### Meagan Olsen:Pattern for computer fire in easy mode
 
 * User Story:As a player, I want my opponent, the computer, to fire in a pattern, so that it can simulate a more realistic opponent.
 * Conversation: Computer will fire in a pattern that could cause it to win the game.
